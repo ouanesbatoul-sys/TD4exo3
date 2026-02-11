@@ -1,7 +1,10 @@
 first
 travail proj
+HEAD
 progression
 edits
 edits encore
 nouvelle fonctionnalite
 encore
+
+parent of 7e662b0 (progression)
